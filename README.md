@@ -1,0 +1,1 @@
+# manager-de-componentes
